@@ -1,4 +1,4 @@
-# Intuz — Your automation partner, one workflow at a time.
+*Intuz — Your automation partner, one workflow at a time.*
 
 <p align="center">
   <picture>
@@ -6,13 +6,11 @@
   </picture>
 </p>
 
-# Automate QuickBooks customers & sales receipts generation from a Google Sheet
-
-Intuz helps organizations orchestrate AI, automation, and enterprise systems through scalable workflows. Our repository showcases proven implementations across healthcare, operations, customer support, document processing, sales, and back-office functions, enabling teams to accelerate automation initiatives without starting from scratch
+[Intuz](https://www.intuz.com) helps organizations orchestrate AI, automation, and enterprise systems through scalable workflows. Our repository showcases proven implementations across healthcare, operations, customer support, document processing, sales, and back-office functions, enabling teams to accelerate automation initiatives without starting from scratch.
 
 [N8N Creator](https://n8n.io/creators/intuz/) · [AI Agent Development Company](https://www.intuz.com/company/) · [n8n Workflow Automation](https://www.intuz.com/workflow-automation-services/) · [For Custom Workflow Automation](https://www.intuz.com/get-started/)
 
----
+# Automate QuickBooks customers & sales receipts generation from a Google Sheet
 
 This n8n template from [Intuz](https://www.intuz.com) provides a complete and automated solution to streamline your sales and accounting process.
 
@@ -78,10 +76,34 @@ Save your changes and activate the workflow. Now, every new row you add to the G
 - A QuickBooks Developer account to obtain the API credentials needed to connect to n8n.
 - At least one Product or Service item set up in your QuickBooks account to be referenced in the sales receipts.
 
+## FAQ
+
+**Is this template free to use?**
+Yes. It's an open-source n8n workflow published by Intuz — copy the workflow JSON from this repo and import it into your own n8n instance at no cost.
+
+**Do I need a paid n8n plan to run this?**
+No. It runs on n8n's free self-hosted Community Edition or on n8n Cloud. You'll need your own credentials for the services this workflow connects to, not a specific n8n pricing tier.
+
+**Does this work if the customer already exists in QuickBooks?**
+Yes — the workflow checks QuickBooks for an existing customer by DisplayName first. If found, it creates the sales receipt against that existing customer's ID; if not, it creates the customer first, then the receipt.
+
+## Related n8n templates from Intuz
+
+- [Automate real-time QuickBooks invoice sync to Google Sheets](https://github.com/Intuz-production/QuickBooks-Invoice-Sync)
+- [Sync new subscribers from Google Sheets to MailerLite without duplicates](https://github.com/Intuz-production/Sync-subscribers-to-MailerLite)
+- [Automate GitHub Pull Requests and JIRA Updates from Git Commits](https://github.com/Intuz-production/Automate-GitHub-PRs-Jira-Updates-from-Git-Commits)
+
+See all of Intuz's free n8n templates: https://www.intuz.com/n8n-workflow-automation-templates/
+
 ## Connect with us
 
-- **Website:** https://www.intuz.com/n8n-workflow-automation-templates/
-- **Email:** getstarted@intuz.com
-- **LinkedIn:** https://www.linkedin.com/company/intuz/
-- **Get Started:** https://n8n.partnerlinks.io/intuz
-- **For Custom Workflow Automation:** https://www.intuz.com/get-started/
+Intuz is a USA-based AI & workflow automation company with 16+ years of experience building custom AI-enabled workflow automations for SMBs and Enterprises, specializing in agentic AI, LLM integrations, and CRM/ERP sync across Healthcare, FinTech, eCommerce, Manufacturing, and Real Estate. Explore 30+ free templates at intuz.com/n8n-workflow-automation-templates or get a custom workflow built at intuz.com/get-started.
+
+* **Website:** https://www.intuz.com/n8n-workflow-automation-templates/
+* **Email:** [getstarted@intuz.com](mailto:getstarted@intuz.com)
+* **LinkedIn:** https://www.linkedin.com/company/intuz/
+* **Get Started:** https://n8n.partnerlinks.io/intuz
+
+## For Custom Workflow Automation
+
+[Click here - Get Started](https://www.intuz.com/get-started/)
