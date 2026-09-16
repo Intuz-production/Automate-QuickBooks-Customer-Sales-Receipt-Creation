@@ -12,7 +12,7 @@
 
 # Automate QuickBooks customers & sales receipts generation from a Google Sheet
 
-This n8n template from [Intuz](https://www.intuz.com) provides a complete and automated solution to streamline your sales and accounting process.
+This n8n template from Intuz provides a complete and automated solution to streamline your sales and accounting process.
 
 Simply add new transaction details to a designated Google Sheet, and this workflow takes over. Using specific status keywords in a column to trigger the process, it automatically creates new customer profiles and generates sales receipts in QuickBooks. This creates a complete, end-to-end system from a simple spreadsheet entry to a formal accounting record, eliminating manual data entry.
 
